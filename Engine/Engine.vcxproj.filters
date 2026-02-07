@@ -1,0 +1,117 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="src">
+      <UniqueIdentifier>{e275a791-1c2c-48e5-bb46-5b52cd84b1a3}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\Events">
+      <UniqueIdentifier>{ccb8984c-ed16-4fa8-90b1-61875c7b77e5}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="include">
+      <UniqueIdentifier>{b119bd56-000f-4acc-956f-c7f45b179b1a}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="include\Engine">
+      <UniqueIdentifier>{f193e67c-ae6d-4150-859d-deb25129812e}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="include\Engine\Core">
+      <UniqueIdentifier>{109ff8ea-c762-409b-9f23-26b11bf37546}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="include\Engine\Events">
+      <UniqueIdentifier>{032c6177-cb70-428f-b40c-43fcfb1dee40}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="include\Engine\Platform">
+      <UniqueIdentifier>{959b9ed9-294a-47e7-aab4-da278e492f17}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\Core">
+      <UniqueIdentifier>{e92ed175-4bda-4602-a421-6323e4d348c2}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\Platform">
+      <UniqueIdentifier>{fb6e717f-2794-42da-a30f-13ef49992693}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="include\Engine\Platform\Windows">
+      <UniqueIdentifier>{3e6f2b66-3e7b-4de7-a096-d7bf4eafd1b1}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\Platform\Windows">
+      <UniqueIdentifier>{c0254ee5-7b50-4b1d-8299-0f465d50b7f3}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="vendor">
+      <UniqueIdentifier>{c6b9692e-7572-4006-aea6-9ced721d03e6}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="vendor\glad">
+      <UniqueIdentifier>{becd71cb-7fee-443d-88c0-6849d4144b90}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="vendor\glad\include">
+      <UniqueIdentifier>{e3818585-0270-4d23-b1c7-b7e399eccdfd}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="vendor\glad\src">
+      <UniqueIdentifier>{13228788-102e-4686-85f1-ff8bd4a6148c}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="vendor\glad\include\glad">
+      <UniqueIdentifier>{a431bd4f-6101-4344-a37f-e017cf1dcd82}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="vendor\glad\include\KHR">
+      <UniqueIdentifier>{7ceddfdc-6f19-422e-8ed3-a4d6d6de742b}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="include\Engine\Renderer">
+      <UniqueIdentifier>{0c9b1391-e9e2-4cdc-a088-e233836b89ae}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="include\Engine\Platform\OpenGL">
+      <UniqueIdentifier>{e7fde14a-9581-4c54-ac7e-bd0d372600f6}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\Platform\OpenGL">
+      <UniqueIdentifier>{69e75a75-99a4-4d32-9c32-d91f8b469bf9}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="include\Engine\Core\Window.h">
+      <Filter>include\Engine\Core</Filter>
+    </ClInclude>
+    <ClInclude Include="include\Engine\Core\Application.h">
+      <Filter>include\Engine\Core</Filter>
+    </ClInclude>
+    <ClInclude Include="include\Engine\Core\Core.h">
+      <Filter>include\Engine\Core</Filter>
+    </ClInclude>
+    <ClInclude Include="include\Engine\Core\EntryPoint.h">
+      <Filter>include\Engine\Core</Filter>
+    </ClInclude>
+    <ClInclude Include="include\Engine\Events\ApplicationEvent.h">
+      <Filter>include\Engine\Events</Filter>
+    </ClInclude>
+    <ClInclude Include="include\Engine\Events\Event.h">
+      <Filter>include\Engine\Events</Filter>
+    </ClInclude>
+    <ClInclude Include="include\Engine\Platform\Windows\WindowsWindow.h">
+      <Filter>include\Engine\Platform\Windows</Filter>
+    </ClInclude>
+    <ClInclude Include="include\Engine\Engine.h">
+      <Filter>include\Engine</Filter>
+    </ClInclude>
+    <ClInclude Include="vendor\glad\include\glad\glad.h">
+      <Filter>vendor\glad\include\glad</Filter>
+    </ClInclude>
+    <ClInclude Include="vendor\glad\include\KHR\khrplatform.h">
+      <Filter>vendor\glad\include\KHR</Filter>
+    </ClInclude>
+    <ClInclude Include="include\Engine\Renderer\GraphicsContext.h">
+      <Filter>include\Engine\Renderer</Filter>
+    </ClInclude>
+    <ClInclude Include="include\Engine\Platform\OpenGL\OpenGLContext.h">
+      <Filter>include\Engine\Platform\OpenGL</Filter>
+    </ClInclude>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="src\Platform\Windows\WindowsWindow.cpp">
+      <Filter>src\Platform\Windows</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Core\Application.cpp">
+      <Filter>src\Core</Filter>
+    </ClCompile>
+    <ClCompile Include="vendor\glad\src\glad.c">
+      <Filter>vendor\glad\src</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Platform\OpenGL\OpenGLContext.cpp">
+      <Filter>src\Platform\OpenGL</Filter>
+    </ClCompile>
+  </ItemGroup>
+</Project>

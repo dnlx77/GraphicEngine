@@ -1,0 +1,8 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="Engine/Engine.vcxproj" Id="615c6c60-a8e1-4a95-b271-c81d381d3127" />
+  <Project Path="Sandbox/Sandbox.vcxproj" Id="ebfb922f-2ae4-4485-8d63-a898980ac021" />
+</Solution>

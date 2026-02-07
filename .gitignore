@@ -1,0 +1,21 @@
+# Cartelle di build (file temporanei e output)
+bin/
+bin-int/
+x64/
+x86/
+Debug/
+Release/
+
+# File temporanei di Visual Studio (IMPORTANTISSIMO)
+.vs/
+*.user
+*.suo
+*.db
+*.opensdf
+*.sdf
+*.ipch
+*.opdb
+
+# File di sistema Windows
+Thumbs.db
+Desktop.ini
